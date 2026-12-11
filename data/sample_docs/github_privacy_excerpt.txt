@@ -1,0 +1,6 @@
+SOURCE: GitHub General Privacy Statement
+URL: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+This statement describes how GitHub handles Personal Data, which is information that is directly linked or can be linked to you.
+It applies to Personal Data that GitHub, Inc. or GitHub B.V. processes as the Data Controller when you interact with websites, applications, and services that display the statement.
+When a school or employer supplies your GitHub account, they assume the role of Data Controller for most Personal Data used in GitHub Services. This enables them to manage and administer your GitHub account, including adjusting privacy settings, and access and utilize your Personal Data, including information about how you use the Services and your content and files.

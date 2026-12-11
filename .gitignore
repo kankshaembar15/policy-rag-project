@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local data, model caches and generated reports
+uploads/
+artifacts/
+.cache/
+.cache_huggingface/
+evaluation_report.json
+.DS_Store
+Thumbs.db

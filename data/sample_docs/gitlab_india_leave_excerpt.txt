@@ -1,0 +1,16 @@
+SOURCE: GitLab Handbook — GitLab India Private Limited information & benefits
+URL: https://handbook.gitlab.com/handbook/entity/india-pvt-ltd/
+
+Statutory Leave Entitlement
+Annual Leave: Team members are entitled to 18 days of Earned Leave per year. Team members accrue 1.5 days (or 12 hours) per month.
+Workers (individual contributors) can accrue up to a maximum of 45 days. However, workers can only carry over 30 days per year. Any days in excess of that will need to be encashed at the end of each calendar year.
+People managers can accrue up to a maximum for 18 days, and are ineligible to carry over or encash any days in excess of that.
+Maternity Leave
+Team members can take up to 26 weeks of Maternity Leave (for up to 2 occasions).
+Paternity Leave
+There is no statutory entitlement for paternity leave, but team members are eligible for GitLab’s Parental Leave policy.
+India Sick and Casual Leave
+India Sick Leave: 12 days annually. The time can be taken intermittently or continuously and will be applied concurrently with GitLab’s Sick Time policy.
+India Casual Leave: 3 days annually. The time can be taken intermittently or continuously.
+Applying for Parental Leave in India
+To initiate your parental leave, submit your time off by selecting Parental Leave Workday at least 30 days before your leave starts.
